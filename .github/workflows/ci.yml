@@ -1,0 +1,62 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: kaveri_rag_test
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U postgres" --health-interval 2s --health-retries 30
+    env:
+      KAVERI_RAG_TEST_DSN: postgresql://postgres:postgres@localhost:5432/kaveri_rag_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -e ".[dev]"
+      - run: pytest -v
+
+  eval:
+    # The quality gate: real embeddings, every config scored, fails below evals/thresholds.yaml.
+    runs-on: ubuntu-latest
+    needs: tests
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: kaveri_rag
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U postgres" --health-interval 2s --health-retries 30
+    env:
+      KAVERI_RAG_DSN: postgresql://postgres:postgres@localhost:5432/kaveri_rag
+      FASTEMBED_CACHE_PATH: /home/runner/.cache/fastembed
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache@v4
+        with:
+          path: /home/runner/.cache/fastembed
+          key: fastembed-bge-small-minilm-v1
+      - run: pip install -e .
+      - name: Retrieval evaluation and gate
+        if: env.ANTHROPIC_API_KEY == ''
+        run: python -m kaveri_rag.evaluate --embedder bge-small --gate
+      - name: Retrieval and answer evaluation and gate
+        if: env.ANTHROPIC_API_KEY != ''
+        run: python -m kaveri_rag.evaluate --embedder bge-small --answers --gate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-results
+          path: evals/results/
