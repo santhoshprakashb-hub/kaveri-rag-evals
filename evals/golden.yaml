@@ -1,0 +1,516 @@
+# Golden set: 100 questions a parent or student might ask Kaveri's helpdesk.
+# Each answerable question names the handbook passages that hold its answer.
+# A retrieved chunk "hits" when it contains one of those passages word for word.
+# kinds: direct (wording close to the handbook), paraphrase (different wording),
+#        number (the answer is a figure), multi (needs two passages),
+#        unanswerable (the handbook does not say; the assistant must not guess).
+
+- id: q001
+  kind: direct
+  question: When do undergraduate applications close for 2026-27?
+  answer: 20 June 2026 at 5 pm; late applications are accepted until 30 June 2026 with a Rs 500 late fee.
+  evidence: ["close on 20 June 2026 at 5 pm"]
+- id: q002
+  kind: number
+  question: How much is the application fee for an SC student?
+  answer: Rs 375.
+  evidence: ["Rs 375 for applicants from SC and ST communities"]
+- id: q003
+  kind: paraphrase
+  question: My son's application was rejected. Do we get the application money back?
+  answer: No. The application fee is not refundable, even when an application is rejected or withdrawn.
+  evidence: ["is not refundable, including when an application is rejected or withdrawn"]
+- id: q004
+  kind: number
+  question: What Class 12 percentage do I need in maths, physics and chemistry for engineering?
+  answer: At least 60 percent aggregate in Mathematics, Physics and Chemistry.
+  evidence: ["an aggregate of at least 60 percent in those three subjects"]
+- id: q005
+  kind: paraphrase
+  question: Can a diploma holder join engineering directly in second year?
+  answer: Yes, through lateral entry, with at least 65 percent in the diploma.
+  evidence: ["Lateral entry to the second year of engineering is open to diploma holders with at least 65 percent"]
+- id: q006
+  kind: paraphrase
+  question: How many days do we have to pay after my daughter's name appears in the rank list?
+  answer: 7 days. The seat is confirmed by paying the first-term tuition within 7 days, or it goes to the waiting list.
+  evidence: ["paying the first-term tuition fee within 7 days of the rank list"]
+- id: q007
+  kind: direct
+  question: When do first-year classes begin?
+  answer: 3 August 2026. Students report to college on 28 July 2026.
+  evidence: ["Classes for first-year students begin on 3 August 2026"]
+- id: q008
+  kind: paraphrase
+  question: What happens if the original certificate does not match what we uploaded?
+  answer: The admission is cancelled.
+  evidence: ["An admission is cancelled if an original document does not match the uploaded copy"]
+- id: q009
+  kind: paraphrase
+  question: Can I move to a different Kaveri college after joining?
+  answer: Only at the end of the first year, if a seat is vacant in the same programme; requests go to the Registrar by 15 May.
+  evidence: ["only at the end of the first year, and only if a seat is vacant in the same programme"]
+- id: q010
+  kind: unanswerable
+  question: Is there a management quota or donation seat for engineering?
+  answer: The handbook does not say.
+  evidence: []
+
+- id: q011
+  kind: number
+  question: What is the tuition fee per term for engineering?
+  answer: Rs 65,000 per term.
+  evidence: ["Tuition for engineering programmes is Rs 65,000 per term"]
+- id: q012
+  kind: number
+  question: How much does the hostel cost each term, and does it include food?
+  answer: Rs 38,000 per term, covering the room and three meals a day.
+  evidence: ["The hostel fee is Rs 38,000 per term, which covers the room and three meals a day"]
+- id: q013
+  kind: direct
+  question: When are odd-term fees due?
+  answer: 15 August.
+  evidence: ["Odd-term fees are due on 15 August"]
+- id: q014
+  kind: paraphrase
+  question: If I pay the fees late, how much extra will I be charged?
+  answer: Rs 50 per day after the due date, up to Rs 1,500 per term.
+  evidence: ["A late fee of Rs 50 per day is charged from the day after the due date, up to a maximum of Rs 1,500 per term"]
+- id: q015
+  kind: paraphrase
+  question: Can we pay the tuition in two parts?
+  answer: Yes. The accounts office can split tuition into two equal instalments; the second is due within 45 days of the normal due date, with no late fee while the plan is kept.
+  evidence: ["split the tuition fee into two equal instalments"]
+- id: q016
+  kind: paraphrase
+  question: Can the hostel fee also be paid in instalments?
+  answer: No. Instalments are not available for the hostel fee.
+  evidence: ["Instalments are not available for the hostel fee"]
+- id: q017
+  kind: paraphrase
+  question: Is there an extra charge if I pay with my credit card?
+  answer: Yes, a 1 percent processing charge on card payments.
+  evidence: ["A card payment carries a processing charge of 1 percent"]
+- id: q018
+  kind: number
+  question: What is the most cash I can pay at the accounts office at once?
+  answer: Rs 10,000 per transaction.
+  evidence: ["only up to Rs 10,000 per transaction"]
+- id: q019
+  kind: paraphrase
+  question: I paid three days ago and still have no receipt. What should I do?
+  answer: Raise a ticket with the accounts office through the portal; receipts normally come within 24 hours.
+  evidence: ["has no receipt after 3 working days raises a ticket with the accounts office through the portal"]
+- id: q020
+  kind: unanswerable
+  question: Do you accept payment by cheque or demand draft?
+  answer: The handbook does not say.
+  evidence: []
+
+- id: q021
+  kind: number
+  question: How much tuition is refunded if I withdraw 10 days after classes start?
+  answer: 80 percent of the tuition.
+  evidence: ["Within 15 days after classes begin: 80 percent of the tuition is refunded"]
+- id: q022
+  kind: number
+  question: My son is leaving 20 days after classes began. What refund will he get?
+  answer: 50 percent of the term's tuition.
+  evidence: ["From 16 to 30 days after classes begin: 50 percent of the tuition is refunded"]
+- id: q023
+  kind: paraphrase
+  question: If I withdraw before classes even start, do I get everything back?
+  answer: The full tuition is refunded less a Rs 1,000 processing charge.
+  evidence: ["Before classes begin: the full tuition is refunded, less a processing charge of Rs 1,000"]
+- id: q024
+  kind: paraphrase
+  question: Is anything refunded after the first month of classes?
+  answer: No tuition is refunded more than 30 days after classes begin.
+  evidence: ["More than 30 days after classes begin: no tuition is refunded"]
+- id: q025
+  kind: paraphrase
+  question: Which fees can never be refunded?
+  answer: The application fee, the examination fee once registered, and any late fee.
+  evidence: ["The application fee, the examination fee once the student has registered for examinations, and any late fee are not refunded"]
+- id: q026
+  kind: number
+  question: How much of the hostel fee comes back for each month I don't stay?
+  answer: Rs 7,600 for each full month remaining in the term; the current month's mess charges are not refunded.
+  evidence: ["at Rs 7,600 per month"]
+- id: q027
+  kind: paraphrase
+  question: How long after leaving can I claim my caution deposit?
+  answer: Within one year of leaving; after that it is not refunded.
+  evidence: ["claims the deposit within one year of leaving"]
+- id: q028
+  kind: paraphrase
+  question: How long does it take to receive a refund?
+  answer: Within 30 working days of the withdrawal date, to the account used for the original payment.
+  evidence: ["within 30 working days of the withdrawal date"]
+- id: q029
+  kind: multi
+  question: I'm on a scholarship and withdrawing in the second week of term. What tuition refund do I get?
+  answer: 80 percent of tuition is refundable at that point, but the part paid by the scholarship goes back to the scholarship provider, not to the student.
+  evidence: ["Within 15 days after classes begin: 80 percent of the tuition is refunded", "is returned to the scholarship provider, not to the student"]
+- id: q030
+  kind: unanswerable
+  question: Can I transfer my refund to a younger sibling's fees instead of taking it to my bank?
+  answer: The handbook does not say.
+  evidence: []
+
+- id: q031
+  kind: number
+  question: What is the minimum attendance needed to write the exam?
+  answer: 75 percent in each course.
+  evidence: ["at least 75 percent attendance in a course to sit that course's end-of-term examination"]
+- id: q032
+  kind: paraphrase
+  question: My attendance is 70 percent in one subject because I was ill. Can I still write the exam?
+  answer: Yes, by applying for condonation on medical grounds to the Head of Department before exam registration closes; it costs Rs 300 per course.
+  evidence: ["between 65 percent and 75 percent in a course may apply for condonation on medical grounds"]
+- id: q033
+  kind: number
+  question: How much does condonation cost?
+  answer: Rs 300 per course.
+  evidence: ["Condonation costs Rs 300 per course"]
+- id: q034
+  kind: paraphrase
+  question: In how many subjects can attendance shortage be condoned in one term?
+  answer: At most two courses per term.
+  evidence: ["at most two courses per term"]
+- id: q035
+  kind: paraphrase
+  question: What happens if attendance falls below 65 percent?
+  answer: The student cannot sit that course's exam and must repeat the course when it is next offered.
+  evidence: ["below 65 percent in a course cannot sit that course's examination and must repeat the course"]
+- id: q036
+  kind: paraphrase
+  question: Will my sick days count as present?
+  answer: Up to 10 days of medical leave per term count as present if a registered doctor's certificate is submitted within 7 days of returning.
+  evidence: ["Medical leave of up to 10 days in a term is counted as present"]
+- id: q037
+  kind: paraphrase
+  question: I went for a placement drive. Will that be marked absent?
+  answer: No. Approved college activities such as placement drives are marked on-duty and counted as present, if approved in advance by the Head of Department.
+  evidence: ["such as inter-college competitions or placement drives, are marked on-duty and counted as present"]
+- id: q038
+  kind: number
+  question: How late can I be before I'm marked absent?
+  answer: More than 10 minutes after the class begins.
+  evidence: ["more than 10 minutes after a class begins is marked absent"]
+- id: q039
+  kind: paraphrase
+  question: How will I as a parent know if my child's attendance is low?
+  answer: Parents of students below 75 percent in any course get an SMS alert every two weeks; attendance is on the portal every Monday.
+  evidence: ["receive an SMS alert every two weeks"]
+- id: q040
+  kind: unanswerable
+  question: Is attendance taken by biometric or face recognition?
+  answer: The handbook does not say.
+  evidence: []
+
+- id: q041
+  kind: number
+  question: How are marks split between internals and the final exam?
+  answer: 40 marks internal assessment and 60 marks end-of-term exam.
+  evidence: ["Internal assessment carries 40 marks and the end-of-term examination carries 60 marks"]
+- id: q042
+  kind: number
+  question: What is the pass mark?
+  answer: At least 50 out of 100 overall and at least 24 out of 60 in the end-of-term exam.
+  evidence: ["at least 50 marks out of 100 overall and at least 24 out of 60 in the end-of-term examination"]
+- id: q043
+  kind: direct
+  question: When does odd-term exam registration close?
+  answer: 20 October.
+  evidence: ["Odd-term registration closes on 20 October"]
+- id: q044
+  kind: paraphrase
+  question: When can I download my hall ticket?
+  answer: 10 days before the first examination, on the portal.
+  evidence: ["Hall tickets are released on the portal 10 days before the first examination"]
+- id: q045
+  kind: paraphrase
+  question: If I reach the exam hall 40 minutes late, will I be allowed in?
+  answer: No. No student is admitted more than 30 minutes after the start.
+  evidence: ["No student is admitted more than 30 minutes after the start"]
+- id: q046
+  kind: paraphrase
+  question: Can I bring my smart watch into the exam?
+  answer: No. Mobile phones, smart watches and programmable calculators are not allowed.
+  evidence: ["Mobile phones, smart watches and programmable calculators are not allowed in the hall"]
+- id: q047
+  kind: number
+  question: What does it cost to rewrite a failed subject?
+  answer: Rs 400 per course for the arrear examination.
+  evidence: ["The arrear examination fee is Rs 400 per course"]
+- id: q048
+  kind: paraphrase
+  question: I'm in final year with two backlogs. Do I have to wait a full term to clear them?
+  answer: No. Final-year students with no more than two arrears can take a supplementary exam within six weeks of the results.
+  evidence: ["Final-year students with no more than two arrears in their last term can take a supplementary examination"]
+- id: q049
+  kind: paraphrase
+  question: How soon after the exams are results announced?
+  answer: Within 45 days of the last examination of the term.
+  evidence: ["Results are published on the portal within 45 days of the last examination of the term"]
+- id: q050
+  kind: unanswerable
+  question: Are exams held online or on paper?
+  answer: The handbook does not say.
+  evidence: []
+
+- id: q051
+  kind: number
+  question: What grade do I get for 85 marks?
+  answer: A+, worth 9 grade points.
+  evidence: ["| 80 to 89 | A+ | 9 |"]
+- id: q052
+  kind: number
+  question: What CGPA do I need for first class with distinction?
+  answer: 8.5 or above, with every course passed at the first attempt.
+  evidence: ["CGPA of 8.5 or above, with every course passed at the first attempt"]
+- id: q053
+  kind: paraphrase
+  question: Can I get a copy of my answer sheet?
+  answer: Yes, a photocopy within 7 days of the results, for Rs 300 per course.
+  evidence: ["A student may ask for a photocopy of an answer script within 7 days of the results"]
+- id: q054
+  kind: number
+  question: How much is revaluation and what is the deadline?
+  answer: Rs 600 per course, within 10 days of the results.
+  evidence: ["apply for revaluation of an answer script within 10 days of the results. The fee is Rs 600 per course"]
+- id: q055
+  kind: paraphrase
+  question: Can my marks go down after revaluation?
+  answer: Yes. The revalued mark replaces the original whether it is higher or lower.
+  evidence: ["The revalued mark replaces the original whether it is higher or lower"]
+- id: q056
+  kind: paraphrase
+  question: Do I get the revaluation fee back if my marks increase?
+  answer: Yes, if the mark rises by at least 5.
+  evidence: ["If the mark rises by at least 5, the revaluation fee is refunded"]
+- id: q057
+  kind: paraphrase
+  question: What is the difference between retotalling and revaluation?
+  answer: Retotalling only checks that every answer was marked and added correctly, costs Rs 200 and must be requested within 7 days; revaluation re-marks the script.
+  evidence: ["Retotalling checks only that every answer was marked and the marks were added correctly"]
+- id: q058
+  kind: paraphrase
+  question: When does a third examiner mark my paper?
+  answer: When the revalued mark differs from the original by more than 10 percent of the maximum.
+  evidence: ["differs from the original by more than 10 percent of the maximum, a third examiner marks it"]
+- id: q059
+  kind: number
+  question: What is the minimum CGPA for second class?
+  answer: 5.0.
+  evidence: ["A CGPA of 5.0 or above is Second Class"]
+- id: q060
+  kind: unanswerable
+  question: How do I convert my CGPA into a percentage?
+  answer: The handbook does not say.
+  evidence: []
+
+- id: q061
+  kind: paraphrase
+  question: Who gets priority for hostel rooms?
+  answer: Students whose home is more than 50 km from the college.
+  evidence: ["whose home is more than 50 km from the college"]
+- id: q062
+  kind: number
+  question: What time does the hostel gate close for first-years?
+  answer: 9 pm (10 pm for other students).
+  evidence: ["The hostel gate closes at 9 pm for first-year students"]
+- id: q063
+  kind: paraphrase
+  question: My daughter is in first year. What do we need to do for her to come home on weekends?
+  answer: She makes an entry in the leave register, and a parent sends written or SMS consent to the warden.
+  evidence: ["First-year students need a parent's written or SMS consent sent to the warden"]
+- id: q064
+  kind: paraphrase
+  question: When can parents visit the hostel?
+  answer: Between 4 pm and 7 pm on any day, if registered at admission.
+  evidence: ["may visit between 4 pm and 7 pm on any day"]
+- id: q065
+  kind: number
+  question: What are the dinner timings in the hostel mess?
+  answer: 7.30 to 9 pm.
+  evidence: ["dinner from 7.30 to 9 pm"]
+- id: q066
+  kind: paraphrase
+  question: If I go home for a week, do I still pay for mess food?
+  answer: You can apply in advance for a mess rebate of Rs 150 per day if away at least 5 consecutive days.
+  evidence: ["a mess rebate of Rs 150 per day"]
+- id: q067
+  kind: paraphrase
+  question: Can I keep an iron in my hostel room?
+  answer: No. Electric heaters and irons are not allowed in rooms.
+  evidence: ["the use of electric heaters and irons in rooms are not allowed"]
+- id: q068
+  kind: paraphrase
+  question: Someone broke the window in our room. Who pays?
+  answer: The repair cost is shared among the room's residents unless one resident is found responsible.
+  evidence: ["shared among its residents unless one resident is found responsible"]
+- id: q069
+  kind: paraphrase
+  question: How many students share a hostel room?
+  answer: Three.
+  evidence: ["Rooms are shared by three students"]
+- id: q070
+  kind: unanswerable
+  question: Are hostel rooms air-conditioned?
+  answer: The handbook does not say.
+  evidence: []
+
+- id: q071
+  kind: number
+  question: What scholarship do I get with 96 percent in Class 12?
+  answer: A merit scholarship of 50 percent of tuition.
+  evidence: ["at least 95 percent in Class 12 receive a merit scholarship of 50 percent of tuition"]
+- id: q072
+  kind: paraphrase
+  question: What do I need to keep my merit scholarship in second year?
+  answer: A CGPA of at least 8.0 and no arrears.
+  evidence: ["renewed each year if the student keeps a CGPA of at least 8.0 and has no arrears"]
+- id: q073
+  kind: number
+  question: What is the family income limit for the need-based scholarship?
+  answer: Below Rs 2.5 lakh a year; it is worth up to Rs 30,000 a year.
+  evidence: ["family income is below Rs 2.5 lakh a year"]
+- id: q074
+  kind: direct
+  question: When do need-based scholarship applications close?
+  answer: 31 August.
+  evidence: ["Applications close on 31 August"]
+- id: q075
+  kind: paraphrase
+  question: My elder son already studies at Kaveri. Is there any discount for my daughter?
+  answer: Yes, the younger sibling receives a 10 percent tuition concession.
+  evidence: ["the younger sibling receives a 10 percent concession on tuition"]
+- id: q076
+  kind: paraphrase
+  question: Can I get both the merit scholarship and the sports scholarship?
+  answer: No. Only one Kaveri scholarship at a time; the student receives the largest.
+  evidence: ["A student can hold only one Kaveri scholarship at a time"]
+- id: q077
+  kind: paraphrase
+  question: Can I combine a government scholarship with a Kaveri one?
+  answer: Yes, but the total cannot exceed the tuition fee.
+  evidence: ["Government scholarships can be combined with Kaveri scholarships, but the total cannot exceed the tuition fee"]
+- id: q078
+  kind: multi
+  question: A sports scholar fails one subject. Do they lose the scholarship?
+  answer: Not for an arrear alone. Scholarships are withdrawn for exam malpractice or a serious conduct offence; the no-arrears rule applies to the merit scholarship.
+  evidence: ["A scholarship is withdrawn if the student is found guilty of malpractice in an examination or of a serious conduct offence", "has no arrears"]
+- id: q079
+  kind: multi
+  question: If I'm caught copying in an exam, what happens to my marks and my scholarship?
+  answer: Zero in that course for the term, referral to the Malpractice Committee, and the scholarship is withdrawn.
+  evidence: ["receives zero in that course for the term", "A scholarship is withdrawn if the student is found guilty of malpractice"]
+- id: q080
+  kind: unanswerable
+  question: Do girl students get a special scholarship?
+  answer: The handbook does not say.
+  evidence: []
+
+- id: q081
+  kind: number
+  question: How many books can an undergraduate borrow and for how long?
+  answer: Up to 4 books for 14 days.
+  evidence: ["Undergraduate students may borrow up to 4 books at a time for 14 days"]
+- id: q082
+  kind: number
+  question: What is the fine for returning a library book late?
+  answer: Rs 5 per day.
+  evidence: ["A book returned late is charged Rs 5 per day"]
+- id: q083
+  kind: paraphrase
+  question: I lost a library book. What do I have to pay?
+  answer: Replace it with a new copy or pay twice its current price.
+  evidence: ["paid for at twice its current price"]
+- id: q084
+  kind: paraphrase
+  question: Is the library open late during exams?
+  answer: Yes, until 10 pm during examination sessions.
+  evidence: ["During examination sessions it stays open until 10 pm"]
+- id: q085
+  kind: number
+  question: How much Wi-Fi data do I get per day?
+  answer: 4 GB per day, on up to two devices.
+  evidence: ["a data limit of 4 GB per day"]
+- id: q086
+  kind: paraphrase
+  question: How often must I change my portal password?
+  answer: Every 90 days.
+  evidence: ["Passwords must be changed every 90 days"]
+- id: q087
+  kind: paraphrase
+  question: Can I read e-books from home?
+  answer: Yes, through the student portal login.
+  evidence: ["from home through the student portal login"]
+- id: q088
+  kind: paraphrase
+  question: Can I install Python on the lab computers?
+  answer: No. Installing software on lab computers is not allowed.
+  evidence: ["Installing software on lab computers is not allowed"]
+- id: q089
+  kind: paraphrase
+  question: What happens to my college email after I graduate?
+  answer: It is closed 6 months after the student leaves.
+  evidence: ["Accounts are closed 6 months after the student leaves the college"]
+- id: q090
+  kind: unanswerable
+  question: Do students get free Microsoft Office licences?
+  answer: The handbook does not say.
+  evidence: []
+
+- id: q091
+  kind: paraphrase
+  question: How can I report ragging without giving my name?
+  answer: Anonymously to the Anti-Ragging Committee through the portal or the helpline.
+  evidence: ["Incidents can be reported anonymously to the Anti-Ragging Committee through the portal or the helpline"]
+- id: q092
+  kind: number
+  question: How long does the Discipline Committee take to decide?
+  answer: Within 21 days of receiving the complaint.
+  evidence: ["The committee decides within 21 days of receiving the complaint"]
+- id: q093
+  kind: number
+  question: What is the largest fine for misconduct?
+  answer: Up to Rs 5,000.
+  evidence: ["a fine of up to Rs 5,000"]
+- id: q094
+  kind: paraphrase
+  question: I disagree with a disciplinary decision. Who can I appeal to?
+  answer: The Principal, within 15 days of the decision.
+  evidence: ["appeal a disciplinary decision to the Principal within 15 days of the decision"]
+- id: q095
+  kind: paraphrase
+  question: My HOD has not solved my complaint in two weeks. What next?
+  answer: Escalate it to the Student Grievance Committee through the portal; it responds within 15 working days.
+  evidence: ["escalates it to the Student Grievance Committee through the portal"]
+- id: q096
+  kind: paraphrase
+  question: Where do I complain about sexual harassment?
+  answer: To the Internal Complaints Committee, ideally within three months of the incident.
+  evidence: ["Complaints of sexual harassment are made to the Internal Complaints Committee"]
+- id: q097
+  kind: paraphrase
+  question: Can our club start an Instagram page with the college logo?
+  answer: Only with written approval from the Principal.
+  evidence: ["without written approval from the Principal"]
+- id: q098
+  kind: paraphrase
+  question: Do I have to wear my ID card on campus?
+  answer: Yes, at all times.
+  evidence: ["Identity cards must be worn on campus at all times"]
+- id: q099
+  kind: multi
+  question: I'm a first-year hostel student and want to come back at 9.30 pm. What do I do?
+  answer: The first-year gate closes at 9 pm, so inform the warden before 6 pm that day.
+  evidence: ["The hostel gate closes at 9 pm for first-year students", "informs the warden before 6 pm the same day"]
+- id: q100
+  kind: unanswerable
+  question: Is there a fine for not following the dress code?
+  answer: The handbook does not say.
+  evidence: []
