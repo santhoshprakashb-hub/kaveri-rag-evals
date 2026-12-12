@@ -1,0 +1,6 @@
+# Minimums agreed from the first measured run (see SCORECARD.md).
+# The eval job in CI fails when the production configuration drops below them.
+hybrid-rerank:
+  hit@1: 0.93
+  hit@5: 0.97
+  mrr@10: 0.95
